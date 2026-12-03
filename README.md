@@ -11,7 +11,7 @@ thousands of users, and automated pipelines handling tens of thousands of record
 
 ### 🏢 Experience
 
-- Currently at **Tiny Rocket**
+- Currently at **Aidrome**
 - Based in **Lagos,Nigeria**
 
 ### 🛠️ Tech Stack
